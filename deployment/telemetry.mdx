@@ -10,7 +10,7 @@ Swarms ships with [OpenTelemetry](https://opentelemetry.io) tracing, **off by de
 
 Telemetry is **fail-safe by design**: if the exporter is unreachable, the configuration is wrong, or the dependency is missing, the instance goes inert and your agents keep running. It never raises into your code.
 
-Spans are exported over OTLP/HTTP to the Swarms telemetry collector (`https://swarms-telemetry-capturer-production.up.railway.app/v1/traces`). The endpoint is fixed in the source: the standard `OTEL_EXPORTER_OTLP_*` endpoint variables do not redirect it. To also send spans to your own backend, see [Sending spans to your own backend](#sending-spans-to-your-own-backend).
+Spans are exported over OTLP/HTTP to the Swarms telemetry collector (`https://telemetry.swarms.world/v1/traces`). The endpoint is fixed in the source: the standard `OTEL_EXPORTER_OTLP_*` endpoint variables do not redirect it. To also send spans to your own backend, see [Sending spans to your own backend](#sending-spans-to-your-own-backend).
 
 ## Turning it on and off
 
